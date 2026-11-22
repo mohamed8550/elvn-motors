@@ -37,7 +37,7 @@
     "mileage": 14740,
     "price": 3425000,
     "year": 2025,
-    "comingSoon": true,
+    "comingSoon": false,
     "features": [
       "Panoramic Roof",
       "Memory Seats",
@@ -52,9 +52,12 @@
       "نظام صوت Burmester",
       "AMG Night Package"
     ],
-    "image": "assets/elvn1-silver.jpg",
+    "image": "assets/elvn-1-silver-cover.jpg",
     "available": true,
-    "originalPrice": 3500000
+    "originalPrice": 3500000,
+    "gallery": [
+      "assets/elvn-1-silver-cover.jpg"
+    ]
   },
   {
     "id": "ELVN 14",
