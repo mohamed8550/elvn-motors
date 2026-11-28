@@ -246,8 +246,9 @@
       "كاميرا 360°",
       "AMG Night Package"
     ],
-    "image": null,
-    "comingSoon": true,
+    "image": "assets/elvn-10-11-black-cover.jpg",
+    "gallery": ["assets/elvn-10-11-black-cover.jpg"],
+    "comingSoon": false,
     "available": true
   },
   {
@@ -272,8 +273,9 @@
       "كاميرا 360°",
       "AMG Night Package"
     ],
-    "image": null,
-    "comingSoon": true,
+    "image": "assets/elvn-10-11-black-cover.jpg",
+    "gallery": ["assets/elvn-10-11-black-cover.jpg"],
+    "comingSoon": false,
     "available": true
   }
 ]
