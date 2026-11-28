@@ -22,12 +22,12 @@
       "KEYLESS-GO",
       "شنطة كهربائية"
     ],
-    "image": "assets/elvn-15-spectral-blue.jpg",
+    "image": "assets/elvn-15-spectral-blue-cover.jpg",
     "gallery": [
-      "assets/elvn-15-spectral-blue.jpg"
+      "assets/elvn-15-spectral-blue-cover.jpg"
     ],
     "available": true,
-    "comingSoon": true
+    "comingSoon": false
   },
   {
     "id": "ELVN1",
