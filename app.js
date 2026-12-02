@@ -51,7 +51,7 @@ function renderCars() {
     if(car.comingSoon) article.classList.add('coming-soon');
     const imageWrap = document.createElement('a'); imageWrap.className = 'car-image'; imageWrap.href = detailUrl; imageWrap.setAttribute('aria-label', 'View ' + car.title + ' ' + car.color);
     const img = document.createElement('img'); img.src = car.image; img.alt = `${car.title} ${car.year || ''}`; img.loading = 'lazy'; img.width = 3072; img.height = 4096;
-    const badge = document.createElement('span'); badge.className = 'car-badge'; badge.textContent = ar ? 'متاحة الآن' : 'AVAILABLE NOW';
+    const badge = document.createElement('span'); badge.className = 'car-badge'; badge.textContent = car.sold ? 'SOLD' : (ar ? 'متاحة الآن' : 'AVAILABLE NOW'); badge.classList.toggle('sold-badge', !!car.sold);
     if(car.image) imageWrap.append(img); else imageWrap.classList.add('photo-pending');
     imageWrap.append(badge);
     if(car.comingSoon){const teaser=document.createElement('span');teaser.className='car-teaser';const teaserLabel=document.createElement('span');teaserLabel.className='teaser-label';teaserLabel.textContent=ar?'لمحة أولى':'A FIRST LOOK';const teaserTitle=document.createElement('strong');teaserTitle.textContent=ar?'كل التفاصيل. قريبًا.':'The full reveal.';const teaserNote=document.createElement('small');teaserNote.textContent=ar?'قريبًا':'Coming soon';teaser.append(teaserLabel,teaserTitle,teaserNote);imageWrap.append(teaser);badge.remove();}
@@ -87,4 +87,4 @@ inventoryNext.addEventListener('click', () => moveInventory(1));
 inventoryTrack.addEventListener('scroll', updateInventoryControls, {passive:true});
 window.addEventListener('resize', updateInventoryControls);
 inventoryTrack.addEventListener('keydown', event => { if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); moveInventory((event.key === 'ArrowRight' ? 1 : -1) * (document.documentElement.dir === 'rtl' ? -1 : 1)); } });
-fetch('data/cars.json?v=black-photos-20261128').then(response => { if (!response.ok) throw new Error('Inventory unavailable'); return response.json(); }).then(data => { cars = Array.isArray(data) ? data.filter(car => car && typeof car.title === 'string' && (typeof car.image === 'string' || car.comingSoon === true) && car.available !== false) : []; renderCars(); }).catch(() => { cars = []; renderCars(); });
+fetch('data/cars.json?v=sold-blue-20261202').then(response => { if (!response.ok) throw new Error('Inventory unavailable'); return response.json(); }).then(data => { cars = Array.isArray(data) ? data.filter(car => car && typeof car.title === 'string' && (typeof car.image === 'string' || car.comingSoon === true) && car.available !== false) : []; renderCars(); }).catch(() => { cars = []; renderCars(); });
