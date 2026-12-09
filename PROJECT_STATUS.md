@@ -17,3 +17,7 @@ Approved for commit and publication on 2026-11-28. Deployment verification follo
 - Added bold champagne SOLD badges to inventory and detail page, including language switches.
 - Updated app.js, car.js, polish.css, data/cars.json and cache versions in HTML entry pages.
 - Verified inventory JSON: only ELVN 15 is sold; all seven cars remain visible. Publication approved by user on 2026-12-02; deployment verification follows push.
+
+## ELVN 11 sold status - 2026-12-09
+- User approved immediate publication. Set sold=true for ELVN 11 in data/cars.json; existing SOLD rendering covers inventory and detail page. Other vehicle records unchanged.
+- Validated inventory JSON and change scope before publishing. Applied directly through GitHub; no local workspace files written.
