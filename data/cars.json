@@ -254,6 +254,7 @@
   },
   {
     "id": "ELVN 11",
+    "sold": true,
     "title": "Mercedes-Benz C180 AMG",
     "year": 2026,
     "mileage": 5400,
